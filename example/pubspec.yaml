@@ -1,0 +1,39 @@
+name: ocrstudiosdk_flutter_example
+description: "Demonstrates how to use the ocrstudiosdk_flutter plugin."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 0.0.1
+environment:
+  sdk: ^3.13.0
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  ocrstudiosdk_flutter:
+    path: ../
+  image_picker: ^1.2.1
+  flutter_svg: ^2.0.10
+  stream_channel: ^2.1.2
+  intl: ^0.20.0
+  camera: ^0.12.1
+  flutter_nfc_kit: ^3.6.2
+  dmrtd:
+    git:
+      url: https://github.com/ZeroPass/dmrtd.git
+      ref: master
+
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  config:
+    enable-swift-package-manager: true
+  assets:
+    - assets/liveness/
+    - assets/config/
+    - assets/kyc_config.json
+  uses-material-design: true
