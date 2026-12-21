@@ -1,0 +1,29 @@
+# Run with:  dart run ffigen --config ffigen.yaml
+name: OCRStudioSdkBindings
+description: |
+  Bindings for `cocrstudiosdk/*.h`.
+
+  Regenerate bindings with `dart run ffigen --config ffigen.yaml`.
+output: 'lib/ffi/ocr_bindings_generated.dart'
+
+headers:
+  entry-points:
+    - 'lib/include/cocrstudiosdk/c_ocr_studio_common.h'
+    - 'lib/include/cocrstudiosdk/c_ocr_studio_image.h'
+    - 'lib/include/cocrstudiosdk/c_ocr_studio_image_system.h'
+    - 'lib/include/cocrstudiosdk/c_ocr_studio_instance.h'
+    - 'lib/include/cocrstudiosdk/c_ocr_studio_processing_config.h'
+    - 'lib/include/cocrstudiosdk/c_ocr_studio_result.h'
+    - 'lib/include/cocrstudiosdk/c_ocr_studio_session.h'
+    - 'lib/include/cocrstudiosdk/c_ocr_studio_string.h'
+  include-directives:
+    - 'lib/include/cocrstudiosdk/*.h'
+
+compiler-opts:
+  - '-Ilib/include'
+
+comments:
+  style: any
+  length: full
+
+silence-enum-warning: true
